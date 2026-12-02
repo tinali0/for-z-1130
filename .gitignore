@@ -1,0 +1,10 @@
+# Keep the original photos/videos out of git: they're huge and contain GPS locations.
+# Only the cleaned, resized copies in photos/web/ are uploaded.
+photos/*
+!photos/web/
+!photos/README.md
+
+# test clips from picking the music
+audio/try/
+
+.DS_Store
