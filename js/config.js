@@ -16,7 +16,7 @@ window.BIRTHDAY = {
   age: "24",                       // ✎ the big number on the cake
   birthdayDate: "2026-11-30",      // used on the lock screen + boarding pass
   music: "",                       // optional: a full song file, e.g. "audio/our-song.mp3"
-  musicLoop: "",                       // "" = her song’s melody played softly (no singing). Or a clip, e.g. "audio/try/clip-A.m4a"
+  musicLoop: "audio/zoe-song.m4a",     // Zoe’s own song (her guitar + voice), looping softly. "" = generated guitar instead
 
   /* 1 ─ torn kraft-paper opening */
   intro: {
