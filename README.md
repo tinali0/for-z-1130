@@ -1,39 +1,51 @@
-# For Zoe — interactive birthday surprise
+# For Zoe 🎂
 
-A small, cinematic, tap-through birthday world in 13 scenes:
+**Happy 24th birthday.**
 
-1. **Gift tag**: torn kraft paper that rips open
-2. **Before we met**: drag Baby Zoe and Baby Tina together
-3. **Toast**: a framed photo of you two → drag a glass over to clink → “Happy birthday, my girl · cheers! 干杯！”
-4. **Film roll**: pull/tap → frames come out one by one in story order (photos + videos), the empty frame last
-5. **Travel map**: plane between your places → memory cards → Las Vegas · Red Rock “to be continued” → boarding pass → heart
-6. **How well do you know me?**: Wavelength-style dial, 3 questions
-7. **3 wishes**: scratch-off ticket
-8. **Slot machine**: coupons
-9. **The gift**: doorbell → box opens → PS5 rises out → P.S.
-10. **A letter**: tap scraps → each adds a cake layer and a paragraph of the letter (Chinese) → strike the match
-11. **Make a wish**: the “24” cake → blow out the candles → ↺ play it again
+This isn't really a code project. It's a little birthday world I made for you.
 
-(The camera-sticker and bouldering scenes are still in `js/app.js` but not in the running order — add `camera` / `climb` back into `SCENES` to bring them back.)
+### 👉 [Open your gift](https://tinali0.github.io/for-z-1130/)
 
-## Personalise it
+*Best on your phone, with the sound on. Tap the gift tag to start.*
 
-Everything lives in **`js/config.js`**: names, the age, every line of text, photos, places (lat/lon), coupons, and cake notes. Lines marked ✎ are placeholders for you to rewrite in your own voice.
+---
 
-Photos go in `photos/`, then you reference them, e.g. `{ src: "photos/first-climb.jpg", label: "first climb" }`.
-An empty `src` shows a soft placeholder with the label.
+## What's waiting inside
 
-Optional music: drop an mp3 into `audio/` and set `music: "audio/our-song.mp3"`.
+It starts with a gift tag you get to tear open. After that:
 
-## Preview locally
+- two babies who had no idea they'd find each other one day
+- a roll of film with our everyday, from our first time climbing outdoors to you becoming the chef
+- every place we've been so far, and where we're flying next (Red Rock 🧗)
+- three wishes to scratch open, and a few coupons you can redeem anytime
+- a little quiz to see how well you know me
+- your present
+- a letter I folded into a cake
+- and one last wish, just for you
 
-```bash
-cd Birthday && python3 -m http.server 5178
-```
-Then open http://localhost:5178. Jump to any scene with `#0` … `#10` in the URL, or use ← / → keys.
-After editing, bump the `?v=` numbers in `index.html` (or hard-refresh) so the browser doesn't serve cached files.
+I won't spoil the rest.
 
-## Share it
+---
 
-It's a static site with no build step, so any static host works (e.g. Netlify Drop: drag the `Birthday` folder in).
-Photos become public at whatever URL you choose, so use an unguessable link and don't push this folder to a public repo.
+## A note
+
+A year ago you answered a stranger's post looking for a climbing partner.
+Everything in here started from that one reply.
+
+Thank you for this year. Happy birthday, my love.
+
+— Tina
+
+<br>
+
+<details>
+<summary><sub>for future me: how this works</sub></summary>
+
+<br>
+
+- All the words and photos live in `js/config.js`; the cleaned photos and videos are in `photos/web/`.
+- To preview locally: `python3 -m http.server 5178` in this folder, then open http://localhost:5178 (add `#0`–`#9` to jump to a scene).
+- To update the live site: commit and `git push`; GitHub Pages refreshes in about a minute.
+- The original photos (with GPS) are kept out of git by `.gitignore` on purpose.
+
+</details>
